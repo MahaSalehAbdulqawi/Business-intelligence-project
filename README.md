@@ -8,9 +8,19 @@ Analyzed 10,000 e-commerce customer records across 8 countries and 40 cities to 
 
 The project involved assessing data quality, preparing and cleaning the data, analyzing key business metrics, and developing interactive dashboards to support business decision-making.
 
+## Skills Applied
+
+- Data Quality Assessment
+- Data Preprocessing and Cleaning
+- Data Transformation
+- Data Analysis
+- KPI Development
+- Power BI Dashboard Design
+- Business Insights and Reporting
+
 ## What I Worked On
 
-- **Data Quality Assessment:** Evaluated data completeness, accuracy, consistency, and identified potential data quality issues.
+- **Data Quality Assessment:** Evaluated data completeness, accuracy, and consistency.
 - **Data Preprocessing:** Handled missing values, incorrect entries, and data inconsistencies using Power Query and Excel.
 - **Data Preparation:** Created additional columns and grouped data to make analysis and visualization easier.
 - **Data Analysis:** Explored sales trends, customer behavior, purchasing patterns, and customer service activity.
