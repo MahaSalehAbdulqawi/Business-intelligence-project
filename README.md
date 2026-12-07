@@ -1,64 +1,50 @@
-# Business-intelligence-project
-An ongoing Business Intelligence project analyzing e-commerce customer behavior, sales performance, and customer service efficiency using Power BI. Focused on identifying behavioral patterns and churn risks to generate actionable insights that support data-driven business decisions.
-
 # E-Commerce Customer Behavior Analysis
-**Business Intelligence Project | MIS 473**
 
-**Status:** In Progress 🚧
+**A Business Intelligence project using Power BI to analyze customer behavior and business performance.**
 
 ## Project Overview
-A Business Intelligence project focused on analyzing e-commerce customer behavior, sales performance, and customer service efficiency using Power BI. The project aims to uncover behavioral patterns and factors associated with customer churn to support data-driven business decisions.
 
-## Project Objectives
-Apply practical Business Intelligence and data analytics techniques through:
-- Assessing data quality and identifying data issues.
-- Cleaning, preprocessing, and transforming raw data.
-- Exploring customer behavior and identifying patterns and relationships.
-- Defining and calculating relevant business KPIs.
-- Developing interactive Power BI dashboards.
-- Applying regression analysis and interpreting results.
-- Translating findings into actionable business recommendations.
+Analyzed 10,000 e-commerce customer records across 8 countries and 40 cities to understand sales performance, customer purchasing behavior, and customer service patterns.
+
+The project involved assessing data quality, preparing and cleaning the data, analyzing key business metrics, and developing interactive dashboards to support business decision-making.
+
+## What I Worked On
+
+- **Data Quality Assessment:** Evaluated data completeness, accuracy, consistency, and identified potential data quality issues.
+- **Data Preprocessing:** Handled missing values, incorrect entries, and data inconsistencies using Power Query and Excel.
+- **Data Preparation:** Created additional columns and grouped data to make analysis and visualization easier.
+- **Data Analysis:** Explored sales trends, customer behavior, purchasing patterns, and customer service activity.
+- **KPI Development:** Created business measures to track revenue, average order value, customer lifetime value, and churn rate.
+- **Dashboard Development:** Built interactive Power BI dashboards with charts, filters, and performance indicators.
+
+## Dashboards
+
+**Sales Department Dashboard**
+
+Analyzes revenue, sales performance, customer value, purchasing behavior, and cart abandonment.
+
+**Customer Service Department Dashboard**
+
+Explores customer service calls, customer churn, purchase inactivity, and geographic service patterns.
+
+## Key Findings
+
+- Total revenue reached approximately **$4.94M**.
+- Customer lifetime value averaged approximately **$1.43K**.
+- The customer churn rate was approximately **28.89%**.
+- Customers with more frequent service calls showed higher churn rates.
+
+## Tools
+
+**Power BI | Power Query | DAX | Microsoft Excel**
 
 ## Dataset
+
 [E-Commerce Customer Behavior Dataset – Kaggle](https://www.kaggle.com/datasets/dhairyajeetsingh/ecommerce-customer-behavior-dataset)
 
-- **Records:** 50,000
-- **Attributes:** 25
-- **Coverage:** 8 countries and 40 cities
-- **Format:** CSV
+## Project Information
 
-## Tools & Technologies
-- Microsoft Power BI
-- Microsoft Excel
-- Data Cleaning & Preprocessing
-- Data Visualization
-- Statistical & Regression Analysis
-
-## Project Scope
-
-**Part 1 – Project Definition & Planning** <badge color="success">Completed</badge>
-- Topic selection and justification.
-- Data sourcing and description.
-- Data quality assessment.
-- Analytical questions and KPIs.
-
-**Part 2 – Analysis & Visualization** <badge color="warning">In Progress</badge>
-- Data preprocessing.
-- Exploratory and diagnostic analysis.
-- Interactive Power BI dashboards.
-- Regression analysis.
-- Insights and business recommendations.
-- Final analytical report.
-
-## Analytical Focus
-
-**Sales Department:** Customer purchasing behavior, order value, and customer lifetime value.
-
-**Customer Service Department:** Service interactions, product returns, cart abandonment, and customer churn.
-
-## Expected Deliverables
-Two interactive Power BI dashboards, regression analysis, and a final analytical report presenting key findings and recommendations.
-
----
-
-*Developed as part of the MIS 473 – Business Intelligence course at King Abdulaziz University.*
+**Course:** MIS 473 – Business Intelligence  
+**Institution:** King Abdulaziz University  
+**Semester:** First Semester 2026  
+**Group:** 1
